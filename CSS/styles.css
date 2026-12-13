@@ -1,0 +1,165 @@
+body {
+    background: red;
+}
+
+.body-black {
+    background: black;
+}
+
+p {
+    text-align: center;
+}
+
+h1 {
+    text-align: center;
+}
+
+h2 {
+    text-align: center;
+}
+
+nav {
+    font-size: 20pt;
+}
+
+table, th, td {
+    background-color: rgb(221, 0, 0);
+    border: 3px solid black;
+    border-collapse: collapse;
+    margin-left: auto;
+    margin-right: auto;
+}
+
+th, td {
+    padding: 5px;
+}
+
+a:hover {
+    scale: 1.1;
+}
+
+.funny-h1-bold {
+    text-shadow: -3px 3px 3px darkred;
+}
+
+.fancy-font {
+    font-family: "Century Gothic", CenturyGothic, Geneva, AppleGothic, sans-serif;
+    font-style: oblique;
+}
+
+.comic-sans {
+    font-family: "Comic Sans MS", "Comic Sans", cursive;
+    text-align: center;
+}
+
+.contact-glow {
+    margin-left: auto;
+    margin-right: auto;
+    width: fit-content;
+    color: white;
+    text-shadow: 0 0 25px white;
+    display: block;
+}
+
+.contact-glow:hover {
+    text-shadow: 0 0 10px white;
+}
+
+#links-flex {
+    background: linear-gradient(45deg, green, pink);
+    color: red;
+
+    display: flex;
+    justify-content: space-evenly;
+
+    margin: auto;
+    padding: 10px;
+    border: 5px solid black;
+}
+
+#index-greeting {
+    text-align: center;
+    animation-name: indexGreeting;
+    animation-duration: 2.5s;
+    animation-timing-function: ease-in-out;
+}
+
+#index-greeting > #index-greeting-name {
+    color: purple;
+    font-family: "Comic Sans MS", "Comic Sans", cursive;
+    font-weight: bold;
+    animation-name: indexGreetingName;
+    animation-duration: 4s;
+    animation-timing-function: ease-out;
+}
+
+#funeral-container {
+    width: 70px;
+    background-color: darkslategray;
+    color: black;
+    padding-top: 30px;
+    padding-left: 5px;
+    padding-right: 5px;
+    margin: auto;
+    border: 4px solid black;
+    border-top-left-radius: 30px;
+    border-top-right-radius: 30px;
+    box-shadow: 0 25px 5px darkred;
+}
+
+#shake {
+    animation: shake 0.1s linear 0s infinite;
+}
+
+#resume-rotate {
+    text-align: center;
+    animation:
+        resumeRotate1 0.3s ease-in 0s forwards,
+        resumeRotate2 0.4s ease-out 0.3s forwards;
+}
+
+@keyframes shake {
+    from {rotate: -0.5deg};
+    to {rotate: 0.5deg};
+}
+
+@keyframes resumeRotate1 {
+    from {rotate: 0deg;}
+    to {
+        rotate: 360deg;
+        scale: 0.6;
+    }
+}
+@keyframes resumeRotate2 {
+    from {
+        rotate: 360deg;
+        scale: 0.6;
+    }
+    to {
+        rotate: 720deg;
+        scale: 1;
+    }
+}
+
+@keyframes indexGreeting {
+    from {opacity: 0;}
+    to {opacity: 1;}
+}
+
+@keyframes indexGreetingName {
+    0% {
+        opacity: 0;
+        text-shadow: 0 0 0;
+    }
+    33% {
+        opacity: 0;
+    }
+    66% {
+        opacity: 1;
+        text-shadow: 0 0 0 darkred;
+    }
+    100% {
+        text-shadow: 0 0 100px red;
+    }
+}
+
