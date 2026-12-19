@@ -61,7 +61,21 @@ a:hover {
     display: block;
 }
 
+.contact-glow-form {
+    display: grid;
+    padding: 5px;
+    color: white;
+    text-shadow: 0 0 25px white;
+    place-items: center;
+    width: 100%;
+    max-width: 400%;
+}
+
 .contact-glow:hover {
+    text-shadow: 0 0 10px white;
+}
+
+.contact-glow-form:hover {
     text-shadow: 0 0 10px white;
 }
 
@@ -75,6 +89,21 @@ a:hover {
     margin: auto;
     padding: 10px;
     border: 5px solid black;
+}
+
+#contactForm {
+    padding: 10px;
+}
+
+#commentBox {
+    width: 400px;
+    height: 100px;
+}
+
+#passwordWarning, #emailWarning, #phoneWarning, #nameWarning {
+    text-align: center;
+    color: red;
+    text-shadow: 0 0 darkred;
 }
 
 #index-greeting {
@@ -114,13 +143,20 @@ a:hover {
 #resume-rotate {
     text-align: center;
     animation:
-        resumeRotate1 0.3s ease-in 0s forwards,
+        resumeRotate1 0.3s ease-in 0s forwards ,
         resumeRotate2 0.4s ease-out 0.3s forwards;
 }
 
+#funnygif {
+    width: 600px;
+    height: 600px; 
+    display: block; 
+    margin: 0 auto;
+}
+
 @keyframes shake {
-    from {rotate: -0.5deg};
-    to {rotate: 0.5deg};
+    from {rotate: -0.5deg}
+    to {rotate: 0.5deg}
 }
 
 @keyframes resumeRotate1 {
