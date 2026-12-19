@@ -13,19 +13,24 @@
       </nav>
     </header>
     <main>
+      <audio controls loop src="music/contacts-song.wav"></audio>
+
       <h1 class="contact-glow">Oh no...</h1>
       <h2 class="contact-glow">The lights are off :(</h2>
       <h3 class="contact-glow">It's ok, the text glows :)</h3>
 
       <form action="https://wp.zybooks.com/form-viewer.php" method="POST" id="contactForm">
 
-        <p class="contact-glow-form">Full Name: <input type="text" name="fullName" id="fullName" required></p>
-        <p class="contact-glow-form">Email: <input type="email" name="email" id="email" required></p>
+        <p class="contact-glow-form">Full Name: <input type="text" name="fullName" id="fullName" required>
+        <span class="contact-glow-form" id="nameWarning"></span></p>
+        <p class="contact-glow-form">Email: <input type="email" name="email" id="email" required>
+        <span class="contact-glow-form" id="emailWarning"></span></p>
         <p class="contact-glow-form">Birthday: <input type="date" name="birthday" id="birthday" required></p>
-        <p class="contact-glow-form">Phone Number: <input type="text" name="phoneNumber" id="phoneNumber" required></p>
-        <p class="contact-glow-form">Create a Password: <input type="text" name="passwordCreate" id="passwordCreate" required</p>
-        <p class="contact-glow-form">Reenter Password: <input type="text" name="passwordReenter" id="passwordReenter" required</p>
-        <span id="passwordMatch"></span>
+        <p class="contact-glow-form">Phone Number: <input type="text" name="phoneNumber" id="phoneNumber" required>
+        <span id="phoneWarning"></span></p>
+        <p class="contact-glow-form">Create a Password: <input type="text" name="passwordCreate" id="passwordCreate" required></p>
+        <p class="contact-glow-form">Reenter Password: <input type="text" name="passwordReenter" id="passwordReenter" required></p>
+        <span id="passwordWarning"></span>
         <p><label for="commentBox" class="contact-glow-form">Comments or questions?</label>
         <textarea id="commentBox"></textarea></p>
         <p class="contact-glow-form"><input type="submit" value="Submit"></p>
@@ -36,7 +41,7 @@
       <p>&copy; Fake copyright.</p>
     </footer>
 
-    <script scr="scripts/scripts.js"></script>
+    <script src="scripts/scripts.js"></script>
 
   </body>
 
